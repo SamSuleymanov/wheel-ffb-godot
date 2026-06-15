@@ -1,0 +1,7 @@
+[configuration]
+entry_symbol = "wheel_ffb_init"
+compatibility_minimum = "4.1"
+
+[libraries]
+windows.debug.x86_64   = "res://addons/wheel_ffb/bin/wheel_ffb.dll"
+windows.release.x86_64 = "res://addons/wheel_ffb/bin/wheel_ffb.dll"
